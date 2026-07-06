@@ -64,8 +64,8 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       <div className="md:hidden">
-        <Sheet className="md:hidden">
-          <SheetTrigger asChild>
+        <Sheet>
+          <SheetTrigger>
             <Button variant="ghost" size="icon">
               <Menu className="h-6 w-6" />
             </Button>

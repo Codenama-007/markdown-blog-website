@@ -36,17 +36,17 @@ export default function Projects() {
               className="flex flex-wrap py-8 md:flex-nowrap"
             >
               <div className="mb-6 flex w-full flex-shrink-0 flex-col md:mb-0 md:w-64">
-                <span className="title-font font-semibold text-white">
+                <span className="title-font font-semibold ">
                   {project.category}
                 </span>
 
-                <span className="mt-1 text-sm text-white">
+                <span className="mt-1 text-sm ">
                   {project.date}
                 </span>
               </div>
 
               <div className="md:flex-grow">
-                <h2 className="title-font mb-3 text-2xl font-medium text-white">
+                <h2 className="title-font mb-3 text-2xl font-medium ">
                   {project.title}
                 </h2>
 
